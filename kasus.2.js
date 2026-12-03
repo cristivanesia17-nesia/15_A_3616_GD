@@ -23,7 +23,7 @@ async function prosesSinkronisasi(npm, kelas, isSuccess) {
 }
 
 async function jalankanAplikasi() {
-  const npm = "3616";
+  const npm = "251713616";
   const kelas = "A";
 
   try {
